@@ -1,0 +1,116 @@
+Source Sheet,Study ID,Original Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,atlas,target_label,atlas_value,laterality,match_type
+Clinical Outcome,alshuft2016,Left Inferior Parietal Cortex,pain,Decrease,1,0,0,40.0,cortical,Angular Gyrus,21,left,manual:exact
+Clinical Outcome,alshuft2016,Right Inferior Parietal Cortex,pain,Decrease,1,0,0,40.0,cortical,Angular Gyrus,21,right,manual:exact
+Clinical Outcome,alshuft2016,Left Caudal Anterior Cingulate Cortex,pain,Decrease,1,0,0,40.0,cortical,"Cingulate Gyrus, anterior division",29,left,manual:exact
+Clinical Outcome,alshuft2016,Left Posterior Cingulate Cortex,pain,Decrease,1,0,0,40.0,cortical,"Cingulate Gyrus, posterior division",30,left,manual:exact
+Clinical Outcome,alshuft2016,Right Pars Orbitalis,pain,Decrease,1,0,0,40.0,cortical,Frontal Orbital Cortex,33,right,manual:exact
+Clinical Outcome,alshuft2016,Left Inferior Temporal Cortex,pain,Decrease,1,0,0,40.0,cortical,"Inferior Temporal Gyrus, anterior division",14,left,manual:exact
+Clinical Outcome,alshuft2016,Left Inferior Temporal Cortex,pain,Decrease,1,0,0,40.0,cortical,"Inferior Temporal Gyrus, posterior division",15,left,manual:exact
+Clinical Outcome,alshuft2016,Left Inferior Temporal Cortex,pain,Decrease,1,0,0,40.0,cortical,"Inferior Temporal Gyrus, temporooccipital part",16,left,manual:exact
+Clinical Outcome,alshuft2016,Left Insula,pain,Decrease,1,0,0,40.0,cortical,Insular Cortex,2,left,manual:exact
+Clinical Outcome,alshuft2016,Left Precuneus,pain,Decrease,1,0,0,40.0,cortical,Precuneous Cortex,31,left,manual:exact
+Clinical Outcome,alshuft2016,Left Superior Frontal Gyrus,pain,Decrease,1,0,0,40.0,cortical,Superior Frontal Gyrus,3,left,manual:exact
+Clinical Outcome,alshuft2016,Left Superior Parietal Cortex,pain,Decrease,1,0,0,40.0,cortical,Superior Parietal Lobule,18,left,manual:exact
+Clinical Outcome,alshuft2016,Left Supramarginal Gyrus,pain,Decrease,1,0,0,40.0,cortical,"Supramarginal Gyrus, anterior division",19,left,manual:exact
+Clinical Outcome,alshuft2016,Right Inferior Parietal Cortex,pain,Decrease,1,0,0,40.0,cortical,"Supramarginal Gyrus, anterior division",19,right,manual:exact
+Clinical Outcome,alshuft2016,Left Supramarginal Gyrus,pain,Decrease,1,0,0,40.0,cortical,"Supramarginal Gyrus, posterior division",20,left,manual:exact
+Clinical Outcome,alshuft2016,Right Inferior Parietal Cortex,pain,Decrease,1,0,0,40.0,cortical,"Supramarginal Gyrus, posterior division",20,right,manual:exact
+Clinical Outcome,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95.0,cortical,"Inferior Temporal Gyrus, anterior division",14,left,manual:exact
+Clinical Outcome,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95.0,cortical,"Inferior Temporal Gyrus, posterior division",15,left,manual:exact
+Clinical Outcome,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95.0,cortical,"Inferior Temporal Gyrus, temporooccipital part",16,left,manual:exact
+Clinical Outcome,barroso2021,Right Insula,pain,Increase,0,1,1,95.0,cortical,Insular Cortex,2,right,manual:exact
+Clinical Outcome,barroso2021,Left Lateral Occipital Cortex,pain,Increase,0,1,1,95.0,cortical,"Lateral Occipital Cortex, inferior division",23,left,manual:exact
+Clinical Outcome,barroso2021,Left Lateral Occipital Cortex,pain,Increase,0,1,1,95.0,cortical,"Lateral Occipital Cortex, superior division",22,left,manual:exact
+Clinical Outcome,barroso2021,Right Middle Frontal Gyrus,pain,Decrease,0,1,1,95.0,cortical,Middle Frontal Gyrus,4,right,manual:exact
+Clinical Outcome,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Middle Temporal Gyrus, anterior division",11,right,manual:exact
+Clinical Outcome,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Middle Temporal Gyrus, posterior division",12,right,manual:exact
+Clinical Outcome,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Middle Temporal Gyrus, temporooccipital part",13,right,manual:exact
+Clinical Outcome,barroso2021,Left Parahippocampal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Parahippocampal Gyrus, anterior division",34,left,manual:exact
+Clinical Outcome,barroso2021,Left Parahippocampal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Parahippocampal Gyrus, posterior division",35,left,manual:exact
+Clinical Outcome,barroso2021,Left Parietal Operculum,pain,Decrease,0,1,1,95.0,cortical,Parietal Operculum Cortex,43,left,manual:exact
+Clinical Outcome,barroso2021,Postcentral Gyrus,function,Decrease,0,1,1,95.0,cortical,Postcentral Gyrus,17,left,manual:exact
+Clinical Outcome,barroso2021,Postcentral Gyrus,function,Decrease,0,1,1,95.0,cortical,Postcentral Gyrus,17,right,manual:exact
+Clinical Outcome,barroso2021,Right Superior Temporal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Superior Temporal Gyrus, anterior division",9,right,manual:exact
+Clinical Outcome,barroso2021,Right Superior Temporal Gyrus,pain,Decrease,0,1,1,95.0,cortical,"Superior Temporal Gyrus, posterior division",10,right,manual:exact
+Clinical Outcome,barroso2021,Left Putamen,pain,Decrease,0,1,1,95.0,subcortical,Left Putamen,6,left,manual:exact
+Clinical Outcome,barroso2023,Left Amygdala,pain,Increase,1,0,1,81.0,subcortical,Left Amygdala,10,left,manual:exact
+Clinical Outcome,barroso2023,Left Hippocampus,pain,Increase,1,0,1,81.0,subcortical,Left Hippocampus,9,left,manual:exact
+Clinical Outcome,barroso2023,Left Thalamus,pain,Increase,1,0,1,81.0,subcortical,Left Thalamus,4,left,manual:exact
+Clinical Outcome,barroso2023,Right Amygdala,pain,Increase,1,0,1,81.0,subcortical,Right Amygdala,20,right,manual:exact
+Clinical Outcome,barroso2023,Right Anterior Hippocampus,pain,Increase,1,0,1,81.0,subcortical,Right Hippocampus,19,right,manual:exact
+Clinical Outcome,barroso2023,Right Thalamus,pain,Increase,1,0,1,81.0,subcortical,Right Thalamus,15,right,manual:exact
+Clinical Outcome,chaim2025,Left Anterior Cingulate Gyrus,function,Decrease,1,0,0,29.0,cortical,"Cingulate Gyrus, anterior division",29,left,manual:exact
+Clinical Outcome,chaim2025,Right Anterior Cingulate Gyrus,function,Decrease,1,0,0,29.0,cortical,"Cingulate Gyrus, anterior division",29,right,manual:exact
+Clinical Outcome,chaim2025,Left Orbitofrontal Cortex,function,Increase,1,0,0,29.0,cortical,Frontal Orbital Cortex,33,left,manual:exact
+Clinical Outcome,chaim2025,Right Orbitofrontal Cortex,function,Increase,1,0,0,29.0,cortical,Frontal Orbital Cortex,33,right,manual:exact
+Clinical Outcome,chaim2025,Left Parahippocampal Gyrus,function,Decrease,1,0,0,29.0,cortical,"Parahippocampal Gyrus, anterior division",34,left,manual:exact
+Clinical Outcome,chaim2025,Right Parahippocampal Gyrus,function,Decrease,1,0,0,29.0,cortical,"Parahippocampal Gyrus, anterior division",34,right,manual:exact
+Clinical Outcome,chaim2025,Left Parahippocampal Gyrus,function,Decrease,1,0,0,29.0,cortical,"Parahippocampal Gyrus, posterior division",35,left,manual:exact
+Clinical Outcome,chaim2025,Right Parahippocampal Gyrus,function,Decrease,1,0,0,29.0,cortical,"Parahippocampal Gyrus, posterior division",35,right,manual:exact
+Clinical Outcome,chaim2025,Right Superior Temporal Cortex,function,Increase,1,0,0,29.0,cortical,"Superior Temporal Gyrus, anterior division",9,right,manual:exact
+Clinical Outcome,chaim2025,Right Superior Temporal Cortex,function,Increase,1,0,0,29.0,cortical,"Superior Temporal Gyrus, posterior division",10,right,manual:exact
+Clinical Outcome,chaim2025,Left Amygdala,function,Decrease,1,0,0,29.0,subcortical,Left Amygdala,10,left,manual:exact
+Clinical Outcome,chaim2025,Left Hippocampus,function,Decrease,1,0,0,29.0,subcortical,Left Hippocampus,9,left,manual:exact
+Clinical Outcome,chaim2025,Right Amygdala,function,Decrease,1,0,0,29.0,subcortical,Right Amygdala,20,right,manual:exact
+Clinical Outcome,chaim2025,Right Hippocampus,function,Decrease,1,0,0,29.0,subcortical,Right Hippocampus,19,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Angular Gyrus,function,Decrease,0,1,0,159.0,cortical,Angular Gyrus,21,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Angular Gyrus,function,Decrease,0,1,0,159.0,cortical,Angular Gyrus,21,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Anterior Cingulate Cortex,function,Decrease,0,1,0,159.0,cortical,"Cingulate Gyrus, anterior division",29,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Anterior Cingulate Cortex,function,Decrease,0,1,0,159.0,cortical,"Cingulate Gyrus, anterior division",29,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Superior Orbitofrontal Gyrus,function,Decrease,0,1,0,159.0,cortical,Frontal Orbital Cortex,33,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Superior Orbitofrontal Gyrus,function,Decrease,0,1,0,159.0,cortical,Frontal Orbital Cortex,33,right,manual:exact
+Clinical Outcome,cheng2024,Right Insula,pain,Decrease,0,1,0,159.0,cortical,Insular Cortex,2,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Precentral Gyrus,function,Decrease,0,1,0,159.0,cortical,Precentral Gyrus,7,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Precentral Gyrus,function,Decrease,0,1,0,159.0,cortical,Precentral Gyrus,7,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Superior Frontal Gyrus,function,Decrease,0,1,0,159.0,cortical,Superior Frontal Gyrus,3,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Superior Frontal Gyrus,function,Decrease,0,1,0,159.0,cortical,Superior Frontal Gyrus,3,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Supramarginal Gyrus,function,Decrease,0,1,0,159.0,cortical,"Supramarginal Gyrus, anterior division",19,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Supramarginal Gyrus,function,Decrease,0,1,0,159.0,cortical,"Supramarginal Gyrus, anterior division",19,right,manual:exact
+Clinical Outcome,cheng2024,Bilateral Supramarginal Gyrus,function,Decrease,0,1,0,159.0,cortical,"Supramarginal Gyrus, posterior division",20,left,manual:exact
+Clinical Outcome,cheng2024,Bilateral Supramarginal Gyrus,function,Decrease,0,1,0,159.0,cortical,"Supramarginal Gyrus, posterior division",20,right,manual:exact
+Clinical Outcome,cheng2024,Right Putamen,pain,Decrease,0,1,0,159.0,subcortical,Right Putamen,17,right,manual:exact
+Clinical Outcome,cottam2016,Left Central Operculum,pain,Increase,0,1,0,26.0,cortical,Central Opercular Cortex,42,left,manual:exact
+Clinical Outcome,cottam2016,Anterior Mid-Cingulate Cortex,pain,Increase,0,1,0,26.0,cortical,"Cingulate Gyrus, anterior division",29,left,manual:exact
+Clinical Outcome,cottam2016,Anterior Mid-Cingulate Cortex,pain,Increase,0,1,0,26.0,cortical,"Cingulate Gyrus, anterior division",29,right,manual:exact
+Clinical Outcome,cottam2016,Left Subgenual Anterior Cingulate Cortex,pain,Increase,0,1,0,26.0,cortical,Subcallosal Cortex,27,left,manual:exact
+Clinical Outcome,cottam2016,Right Subgenual Anterior Cingulate Cortex,pain,Increase,0,1,0,26.0,cortical,Subcallosal Cortex,27,right,manual:exact
+Clinical Outcome,cottam2016,Right Temporal Occipital Fusiform Cortex,pain,Increase,0,1,0,26.0,cortical,Temporal Occipital Fusiform Cortex,39,right,manual:exact
+Clinical Outcome,cottam2016,Brainstem,pain,Increase,0,1,0,26.0,subcortical,Brain-Stem,8,bilateral,manual:exact
+Clinical Outcome,cottam2016,Left Amygdala,pain,Increase,0,1,0,26.0,subcortical,Left Amygdala,10,left,manual:exact
+Clinical Outcome,cottam2016,Left Hippocampus,pain,Increase,0,1,0,26.0,subcortical,Left Hippocampus,9,left,manual:exact
+Clinical Outcome,cottam2016,Left Putamen,pain,Increase,0,1,0,26.0,subcortical,Left Putamen,6,left,manual:exact
+Clinical Outcome,cottam2016,Left Posterior Thalamus,pain,Increase,0,1,0,26.0,subcortical,Left Thalamus,4,left,manual:exact
+Clinical Outcome,cottam2016,Right Amygdala,pain,Increase,0,1,0,26.0,subcortical,Right Amygdala,20,right,manual:exact
+Clinical Outcome,cottam2016,Right Hippocampus,pain,Increase,0,1,0,26.0,subcortical,Right Hippocampus,19,right,manual:exact
+Clinical Outcome,cottam2018,Left Posterior Cingulate Cortex,pain,Increase,0,1,0,25.0,cortical,"Cingulate Gyrus, posterior division",30,left,manual:exact
+Clinical Outcome,cottam2018,Right Anterior Insula,pain,Increase,0,1,0,25.0,cortical,Insular Cortex,2,right,manual:exact
+Clinical Outcome,cottam2018,Left Superior Frontal Gyrus,pain,Increase,0,1,0,25.0,cortical,Superior Frontal Gyrus,3,left,manual:exact
+Clinical Outcome,guo2021,Left Insula,pain,Decrease,1,0,0,13.0,cortical,Insular Cortex,2,left,manual:exact
+Clinical Outcome,guo2021,Left Fusiform Gyrus,pain,Increase,0,1,0,13.0,cortical,Occipital Fusiform Gyrus,40,left,manual:exact
+Clinical Outcome,guo2021,Left Fusiform Gyrus,pain,Increase,0,1,0,13.0,cortical,"Temporal Fusiform Cortex, anterior division",37,left,manual:exact
+Clinical Outcome,guo2021,Left Fusiform Gyrus,pain,Increase,0,1,0,13.0,cortical,"Temporal Fusiform Cortex, posterior division",38,left,manual:exact
+Clinical Outcome,guo2021,Left Fusiform Gyrus,pain,Increase,0,1,0,13.0,cortical,Temporal Occipital Fusiform Cortex,39,left,manual:exact
+Clinical Outcome,hiramatsu2014,Left Dorsolateral Prefrontal Cortex,pain,Increase,0,1,0,12.0,cortical,Middle Frontal Gyrus,4,left,manual:exact
+Clinical Outcome,hiramatsu2014,Right Dorsolateral Prefrontal Cortex,pain,Increase,0,1,0,12.0,cortical,Middle Frontal Gyrus,4,right,manual:exact
+Clinical Outcome,iwabuchi2020,Right Dorsomedial Thalamus,pain,Increase,0,1,0,44.0,subcortical,Right Thalamus,15,right,manual:exact
+Clinical Outcome,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37.0,cortical,"Middle Temporal Gyrus, anterior division",11,left,manual:exact
+Clinical Outcome,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37.0,cortical,"Middle Temporal Gyrus, posterior division",12,left,manual:exact
+Clinical Outcome,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37.0,cortical,"Middle Temporal Gyrus, temporooccipital part",13,left,manual:exact
+Clinical Outcome,lewis2018,Ipsilateral Primary Somatosensory Cortex (S1),pain,Increase,1,0,1,29.0,cortical,Postcentral Gyrus,17,right,manual:exact
+Clinical Outcome,lewis2020,Right Insula,pain,Increase,1,0,1,46.0,cortical,Insular Cortex,2,right,manual:exact
+Clinical Outcome,lewis2020,Left Caudate Nucleus,pain,Decrease,1,0,1,46.0,subcortical,Left Caudate,5,left,manual:exact
+Clinical Outcome,lewis2020,Right Nucleus Accumbens,pain,Increase,1,0,1,46.0,subcortical,Right Accumbens,21,right,manual:exact
+Clinical Outcome,lewis2020,Right Amygdala,pain,Increase,1,0,1,46.0,subcortical,Right Amygdala,20,right,manual:exact
+Clinical Outcome,lewis2020,Right Putamen,pain,Increase,1,0,1,46.0,subcortical,Right Putamen,17,right,manual:exact
+Clinical Outcome,lewis2020,Right Thalamus,pain,Increase,1,0,1,46.0,subcortical,Right Thalamus,15,right,manual:exact
+Clinical Outcome,mao2024,Medial Frontal Cortex,pain,Decrease,0,1,0,27.0,cortical,Frontal Medial Cortex,25,left,manual:exact
+Clinical Outcome,mao2024,Medial Frontal Cortex,pain,Decrease,0,1,0,27.0,cortical,Frontal Medial Cortex,25,right,manual:exact
+Clinical Outcome,mao2024,Sensorimotor Cortex,pain,Decrease,0,1,0,27.0,cortical,Postcentral Gyrus,17,left,manual:exact
+Clinical Outcome,mao2024,Sensorimotor Cortex,pain,Decrease,0,1,0,27.0,cortical,Postcentral Gyrus,17,right,manual:exact
+Clinical Outcome,mao2024,Sensorimotor Cortex,pain,Decrease,0,1,0,27.0,cortical,Precentral Gyrus,7,left,manual:exact
+Clinical Outcome,mao2024,Sensorimotor Cortex,pain,Decrease,0,1,0,27.0,cortical,Precentral Gyrus,7,right,manual:exact
+Clinical Outcome,mao2024,Right Dorsolateral Superior Frontal Gyrus,pain,Increase,0,1,0,27.0,cortical,Superior Frontal Gyrus,3,right,manual:exact
+Clinical Outcome,mao2024,Thalamus,pain,Decrease,0,1,0,27.0,subcortical,Left Thalamus,4,left,manual:exact
+Clinical Outcome,mao2024,Thalamus,pain,Decrease,0,1,0,27.0,subcortical,Right Thalamus,15,right,manual:exact
+Clinical Outcome,ushio2024,Right Orbitofrontal Cortex,pain,Decrease,0,1,1,15.0,cortical,Frontal Orbital Cortex,33,right,manual:exact
+Clinical Outcome,ushio2024,Left Anterior Insula,pain,Decrease,0,1,1,15.0,cortical,Insular Cortex,2,left,manual:exact

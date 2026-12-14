@@ -1,0 +1,95 @@
+Unnamed: 0,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,Source Sheet
+,chaim2025,Left Amygdala,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Left Hippocampus,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Left Parahippocampal Gyrus,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Right Amygdala,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Right Hippocampus,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Right Parahippocampal Gyrus,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Left Anterior Cingulate Gyrus,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Right Anterior Cingulate Gyrus,function,Decrease,1,0,0,29,Clinical Outcome
+,chaim2025,Left Orbitofrontal Cortex,function,Increase,1,0,0,29,Clinical Outcome
+,chaim2025,Right Orbitofrontal Cortex,function,Increase,1,0,0,29,Clinical Outcome
+,chaim2025,Right Superior Temporal Cortex,function,Increase,1,0,0,29,Clinical Outcome
+,alshuft2016,Right Pars Orbitalis,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Right Inferior Parietal Cortex,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Rostral Middle Frontal Gyrus,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Inferior Temporal Cortex,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Posterior Cingulate Cortex,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Superior Parietal Cortex,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Insula,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Supramarginal Gyrus,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Superior Frontal Gyrus,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Inferior Parietal Cortex,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Precuneus,pain,Decrease,1,0,0,40,Clinical Outcome
+,alshuft2016,Left Caudal Anterior Cingulate Cortex,pain,Decrease,1,0,0,40,Clinical Outcome
+,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Right Paracingulate Cortex,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Left Lateral Occipital Cortex,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Right Insula,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Left Parietal Operculum,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Left Putamen,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Right Middle Frontal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Left Parahippocampal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Right Superior Temporal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Postcentral Gyrus,function,Decrease,0,1,1,95,Clinical Outcome
+,cheng2022,Body of Corpus Callosum,function,Decrease,1,0,0,88,Clinical Outcome
+,cheng2022,Splenium of Corpus Callosum,function,Decrease,1,0,0,88,Clinical Outcome
+,cheng2024,Bilateral Precentral Gyrus,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Supramarginal Gyrus,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Angular Gyrus,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Superior Frontal Gyrus,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Inferior Parietal Gyrus,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Superior Orbitofrontal Gyrus,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Anterior Cingulate Cortex,function,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Right Putamen,pain,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Right Insula,pain,Decrease,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Superior Frontal Gyrus,pain,Decrease,0,1,0,159,Clinical Outcome
+,cottam2016,Left Central Operculum,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Left Putamen,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Brainstem,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Left Posterior Thalamus,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Left Hippocampus,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Right Hippocampus,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Left Mid-Insula,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Left Amygdala,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Right Amygdala,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Anterior Mid-Cingulate Cortex,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Right Subgenual Anterior Cingulate Cortex,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Left Subgenual Anterior Cingulate Cortex,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2016,Right Temporal Occipital Fusiform Cortex,pain,Increase,0,1,0,26,Clinical Outcome
+,cottam2018,Right Anterior Insula,pain,Increase,0,1,0,25,Clinical Outcome
+,cottam2018,Left Posterior Cingulate Cortex,pain,Increase,0,1,0,25,Clinical Outcome
+,cottam2018,Left Superior Frontal Gyrus,pain,Increase,0,1,0,25,Clinical Outcome
+,guo2021,Left Insula,pain,Decrease,1,0,0,13,Clinical Outcome
+,guo2021,Left Fusiform Gyrus,pain,Increase,0,1,0,13,Clinical Outcome
+,hiramatsu2014,Right Dorsolateral Prefrontal Cortex,pain,Increase,0,1,0,12,Clinical Outcome
+,hiramatsu2014,Left Dorsolateral Prefrontal Cortex,pain,Increase,0,1,0,12,Clinical Outcome
+,hiramatsu2014,Right Dorsolateral Prefrontal Cortex,function,Decrease,0,1,0,12,Clinical Outcome
+,iwabuchi2020,Right Dorsomedial Thalamus,pain,Increase,0,1,0,44,Clinical Outcome
+,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37,Clinical Outcome
+,kang2024,Right Hemisphere Network,pain,Increase,0,1,1,46,Clinical Outcome
+,mao2024,Medial Frontal Cortex,pain,Decrease,0,1,0,27,Clinical Outcome
+,mao2024,Thalamus,pain,Decrease,0,1,0,27,Clinical Outcome
+,mao2024,Sensorimotor Cortex,pain,Decrease,0,1,0,27,Clinical Outcome
+,mao2024,Right Dorsolateral Superior Frontal Gyrus,pain,Increase,0,1,0,27,Clinical Outcome
+,mao2024,Right Medial Frontal Gyrus,pain,Increase,0,1,0,27,Clinical Outcome
+,wang2025,Fimbria,pain,Moderator,1,0,0,36,Clinical Outcome
+,barroso2023,Left Thalamus,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Right Thalamus,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Left Amygdala,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Right Amygdala,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Left Hippocampus,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Right Anterior Hippocampus,pain,Increase,1,0,1,81,Clinical Outcome
+,gwilym2010,Cerebellar Vermis VI,pain,Increase,1,0,1,16,Clinical Outcome
+,lewis2018,Ipsilateral Primary Somatosensory Cortex (S1),pain,Increase,1,0,1,29,Clinical Outcome
+,lewis2020,Right Amygdala,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Right Nucleus Accumbens,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Periaqueductal Gray,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Left Caudate Nucleus,pain,Decrease,1,0,1,46,Clinical Outcome
+,lewis2020,Right Insula,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Right Thalamus,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Right Putamen,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Nucleus Cuneiformis,pain,Decrease,1,0,1,46,Clinical Outcome
+,ushio2024,Left Anterior Insula,pain,Decrease,0,1,1,15,Clinical Outcome
+,ushio2024,Right Orbitofrontal Cortex,pain,Decrease,0,1,1,15,Clinical Outcome

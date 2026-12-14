@@ -1,0 +1,52 @@
+atlas,target_label,laterality,patients,studies
+cortical,"Cingulate Gyrus, anterior division",left,254.0,4
+cortical,Frontal Orbital Cortex,right,228.0,3
+cortical,Superior Frontal Gyrus,left,224.0,3
+cortical,"Cingulate Gyrus, anterior division",right,214.0,3
+cortical,Angular Gyrus,left,199.0,2
+cortical,Angular Gyrus,right,199.0,2
+cortical,"Supramarginal Gyrus, anterior division",left,199.0,2
+cortical,"Supramarginal Gyrus, anterior division",right,199.0,2
+cortical,"Supramarginal Gyrus, posterior division",left,199.0,2
+cortical,"Supramarginal Gyrus, posterior division",right,199.0,2
+cortical,Frontal Orbital Cortex,left,188.0,2
+cortical,Precentral Gyrus,left,186.0,2
+cortical,Precentral Gyrus,right,186.0,2
+cortical,Superior Frontal Gyrus,right,186.0,2
+cortical,Insular Cortex,right,184.0,2
+subcortical,Right Putamen,right,159.0,1
+subcortical,Right Thalamus,right,71.0,2
+cortical,"Cingulate Gyrus, posterior division",left,65.0,2
+subcortical,Left Amygdala,left,55.0,2
+subcortical,Left Hippocampus,left,55.0,2
+subcortical,Right Amygdala,right,55.0,2
+subcortical,Right Hippocampus,right,55.0,2
+cortical,Insular Cortex,left,53.0,2
+subcortical,Left Thalamus,left,53.0,2
+cortical,"Inferior Temporal Gyrus, anterior division",left,40.0,1
+cortical,"Inferior Temporal Gyrus, posterior division",left,40.0,1
+cortical,"Inferior Temporal Gyrus, temporooccipital part",left,40.0,1
+cortical,Precuneous Cortex,left,40.0,1
+cortical,Superior Parietal Lobule,left,40.0,1
+cortical,"Parahippocampal Gyrus, anterior division",left,29.0,1
+cortical,"Parahippocampal Gyrus, anterior division",right,29.0,1
+cortical,"Parahippocampal Gyrus, posterior division",left,29.0,1
+cortical,"Parahippocampal Gyrus, posterior division",right,29.0,1
+cortical,"Superior Temporal Gyrus, anterior division",right,29.0,1
+cortical,"Superior Temporal Gyrus, posterior division",right,29.0,1
+cortical,Frontal Medial Cortex,left,27.0,1
+cortical,Frontal Medial Cortex,right,27.0,1
+cortical,Postcentral Gyrus,left,27.0,1
+cortical,Postcentral Gyrus,right,27.0,1
+cortical,Central Opercular Cortex,left,26.0,1
+cortical,Subcallosal Cortex,left,26.0,1
+cortical,Subcallosal Cortex,right,26.0,1
+cortical,Temporal Occipital Fusiform Cortex,right,26.0,1
+subcortical,Brain-Stem,bilateral,26.0,1
+subcortical,Left Putamen,left,26.0,1
+cortical,Occipital Fusiform Gyrus,left,13.0,1
+cortical,"Temporal Fusiform Cortex, anterior division",left,13.0,1
+cortical,"Temporal Fusiform Cortex, posterior division",left,13.0,1
+cortical,Temporal Occipital Fusiform Cortex,left,13.0,1
+cortical,Middle Frontal Gyrus,left,12.0,1
+cortical,Middle Frontal Gyrus,right,12.0,1

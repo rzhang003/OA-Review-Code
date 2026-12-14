@@ -1,0 +1,6 @@
+row,Source Sheet,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,status,target_atlas,target_label,laterality,atlas_value,match_type
+24,Clinical Outcome,barroso2021,Right Paracingulate Cortex,pain,Increase,0,1,1,95,UNMATCHED,,,,,
+75,Clinical Outcome,kang2024,Right Hemisphere Network,pain,Increase,0,1,1,46,UNMATCHED,,,,,
+100,Clinical Outcome,gwilym2010,Cerebellar Vermis VI,pain,Increase,1,0,1,16,UNMATCHED,,,,,
+104,Clinical Outcome,lewis2020,Periaqueductal Gray,pain,Increase,1,0,1,46,UNMATCHED,,,,,
+109,Clinical Outcome,lewis2020,Nucleus Cuneiformis,pain,Decrease,1,0,1,46,UNMATCHED,,,,,

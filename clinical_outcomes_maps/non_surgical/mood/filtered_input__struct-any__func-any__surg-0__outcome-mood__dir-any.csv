@@ -1,0 +1,12 @@
+Unnamed: 0,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,Source Sheet
+,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,Clinical Outcome
+,cheng2024,Bilateral Lingual Gyrus,mood,Increase,0,1,0,159,Clinical Outcome
+,cottam2018,Left Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,25,Clinical Outcome
+,cottam2018,Right Middle Temporal Gyrus,mood,Decrease,0,1,0,25,Clinical Outcome
+,cottam2018,Right Inferior Frontal Gyrus,mood,Decrease,0,1,0,25,Clinical Outcome
+,hiramatsu2014,Left Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,12,Clinical Outcome
+,mao2024,Sensorimotor Cortex,mood,Decrease,0,1,0,27,Clinical Outcome
+,mao2024,Thalamus,mood,Decrease,0,1,0,27,Clinical Outcome
+,terry2022,Bilateral Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,136,Clinical Outcome
+,terry2022,Bilateral Insula,mood,Decrease,0,1,0,136,Clinical Outcome
+,terry2022,Bilateral Primary Somatosensory Cortex (S1),mood,Decrease,0,1,0,136,Clinical Outcome

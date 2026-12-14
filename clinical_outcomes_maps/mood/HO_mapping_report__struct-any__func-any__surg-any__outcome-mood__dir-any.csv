@@ -1,0 +1,28 @@
+row,Source Sheet,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,status,target_atlas,target_label,laterality,atlas_value,match_type
+43,Clinical Outcome,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,"Inferior Temporal Gyrus, anterior division",left,14,manual:exact
+43,Clinical Outcome,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,"Inferior Temporal Gyrus, anterior division",right,14,manual:exact
+43,Clinical Outcome,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,"Inferior Temporal Gyrus, posterior division",left,15,manual:exact
+43,Clinical Outcome,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,"Inferior Temporal Gyrus, posterior division",right,15,manual:exact
+43,Clinical Outcome,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,"Inferior Temporal Gyrus, temporooccipital part",left,16,manual:exact
+43,Clinical Outcome,cheng2024,Bilateral Inferior Temporal Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,"Inferior Temporal Gyrus, temporooccipital part",right,16,manual:exact
+44,Clinical Outcome,cheng2024,Bilateral Lingual Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,Lingual Gyrus,left,36,manual:exact
+44,Clinical Outcome,cheng2024,Bilateral Lingual Gyrus,mood,Increase,0,1,0,159,MATCHED,cortical,Lingual Gyrus,right,36,manual:exact
+64,Clinical Outcome,cottam2018,Left Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,25,MATCHED,cortical,Middle Frontal Gyrus,left,4,manual:exact
+65,Clinical Outcome,cottam2018,Right Middle Temporal Gyrus,mood,Decrease,0,1,0,25,MATCHED,cortical,"Middle Temporal Gyrus, anterior division",right,11,manual:exact
+65,Clinical Outcome,cottam2018,Right Middle Temporal Gyrus,mood,Decrease,0,1,0,25,MATCHED,cortical,"Middle Temporal Gyrus, posterior division",right,12,manual:exact
+65,Clinical Outcome,cottam2018,Right Middle Temporal Gyrus,mood,Decrease,0,1,0,25,MATCHED,cortical,"Middle Temporal Gyrus, temporooccipital part",right,13,manual:exact
+66,Clinical Outcome,cottam2018,Right Inferior Frontal Gyrus,mood,Decrease,0,1,0,25,MATCHED,cortical,"Inferior Frontal Gyrus, pars triangularis",right,5,manual:exact
+66,Clinical Outcome,cottam2018,Right Inferior Frontal Gyrus,mood,Decrease,0,1,0,25,MATCHED,cortical,"Inferior Frontal Gyrus, pars opercularis",right,6,manual:exact
+72,Clinical Outcome,hiramatsu2014,Left Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,12,MATCHED,cortical,Middle Frontal Gyrus,left,4,manual:exact
+87,Clinical Outcome,mao2024,Sensorimotor Cortex,mood,Decrease,0,1,0,27,MATCHED,cortical,Precentral Gyrus,left,7,manual:exact
+87,Clinical Outcome,mao2024,Sensorimotor Cortex,mood,Decrease,0,1,0,27,MATCHED,cortical,Precentral Gyrus,right,7,manual:exact
+87,Clinical Outcome,mao2024,Sensorimotor Cortex,mood,Decrease,0,1,0,27,MATCHED,cortical,Postcentral Gyrus,left,17,manual:exact
+87,Clinical Outcome,mao2024,Sensorimotor Cortex,mood,Decrease,0,1,0,27,MATCHED,cortical,Postcentral Gyrus,right,17,manual:exact
+88,Clinical Outcome,mao2024,Thalamus,mood,Decrease,0,1,0,27,MATCHED,subcortical,Left Thalamus,left,4,manual:exact
+88,Clinical Outcome,mao2024,Thalamus,mood,Decrease,0,1,0,27,MATCHED,subcortical,Right Thalamus,right,15,manual:exact
+89,Clinical Outcome,terry2022,Bilateral Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,136,MATCHED,cortical,Middle Frontal Gyrus,left,4,manual:exact
+89,Clinical Outcome,terry2022,Bilateral Dorsolateral Prefrontal Cortex,mood,Decrease,0,1,0,136,MATCHED,cortical,Middle Frontal Gyrus,right,4,manual:exact
+90,Clinical Outcome,terry2022,Bilateral Insula,mood,Decrease,0,1,0,136,MATCHED,cortical,Insular Cortex,left,2,manual:exact
+90,Clinical Outcome,terry2022,Bilateral Insula,mood,Decrease,0,1,0,136,MATCHED,cortical,Insular Cortex,right,2,manual:exact
+91,Clinical Outcome,terry2022,Bilateral Primary Somatosensory Cortex (S1),mood,Decrease,0,1,0,136,MATCHED,cortical,Postcentral Gyrus,left,17,manual:exact
+91,Clinical Outcome,terry2022,Bilateral Primary Somatosensory Cortex (S1),mood,Decrease,0,1,0,136,MATCHED,cortical,Postcentral Gyrus,right,17,manual:exact

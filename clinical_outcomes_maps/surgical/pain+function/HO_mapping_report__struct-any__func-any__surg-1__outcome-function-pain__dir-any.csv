@@ -1,0 +1,42 @@
+row,Source Sheet,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,status,target_atlas,target_label,laterality,atlas_value,match_type
+23,Clinical Outcome,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95,MATCHED,cortical,"Inferior Temporal Gyrus, anterior division",left,14,manual:exact
+23,Clinical Outcome,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95,MATCHED,cortical,"Inferior Temporal Gyrus, posterior division",left,15,manual:exact
+23,Clinical Outcome,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95,MATCHED,cortical,"Inferior Temporal Gyrus, temporooccipital part",left,16,manual:exact
+24,Clinical Outcome,barroso2021,Right Paracingulate Cortex,pain,Increase,0,1,1,95,UNMATCHED,,,,,
+25,Clinical Outcome,barroso2021,Left Lateral Occipital Cortex,pain,Increase,0,1,1,95,MATCHED,cortical,"Lateral Occipital Cortex, superior division",left,22,manual:exact
+25,Clinical Outcome,barroso2021,Left Lateral Occipital Cortex,pain,Increase,0,1,1,95,MATCHED,cortical,"Lateral Occipital Cortex, inferior division",left,23,manual:exact
+26,Clinical Outcome,barroso2021,Right Insula,pain,Increase,0,1,1,95,MATCHED,cortical,Insular Cortex,right,2,manual:exact
+27,Clinical Outcome,barroso2021,Left Parietal Operculum,pain,Decrease,0,1,1,95,MATCHED,cortical,Parietal Operculum Cortex,left,43,manual:exact
+28,Clinical Outcome,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Middle Temporal Gyrus, anterior division",right,11,manual:exact
+28,Clinical Outcome,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Middle Temporal Gyrus, posterior division",right,12,manual:exact
+28,Clinical Outcome,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Middle Temporal Gyrus, temporooccipital part",right,13,manual:exact
+29,Clinical Outcome,barroso2021,Left Putamen,pain,Decrease,0,1,1,95,MATCHED,subcortical,Left Putamen,left,6,manual:exact
+30,Clinical Outcome,barroso2021,Right Middle Frontal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,Middle Frontal Gyrus,right,4,manual:exact
+31,Clinical Outcome,barroso2021,Left Parahippocampal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Parahippocampal Gyrus, anterior division",left,34,manual:exact
+31,Clinical Outcome,barroso2021,Left Parahippocampal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Parahippocampal Gyrus, posterior division",left,35,manual:exact
+32,Clinical Outcome,barroso2021,Right Superior Temporal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Superior Temporal Gyrus, anterior division",right,9,manual:exact
+32,Clinical Outcome,barroso2021,Right Superior Temporal Gyrus,pain,Decrease,0,1,1,95,MATCHED,cortical,"Superior Temporal Gyrus, posterior division",right,10,manual:exact
+33,Clinical Outcome,barroso2021,Postcentral Gyrus,function,Decrease,0,1,1,95,MATCHED,cortical,Postcentral Gyrus,left,17,manual:exact
+33,Clinical Outcome,barroso2021,Postcentral Gyrus,function,Decrease,0,1,1,95,MATCHED,cortical,Postcentral Gyrus,right,17,manual:exact
+74,Clinical Outcome,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37,MATCHED,cortical,"Middle Temporal Gyrus, anterior division",left,11,manual:exact
+74,Clinical Outcome,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37,MATCHED,cortical,"Middle Temporal Gyrus, posterior division",left,12,manual:exact
+74,Clinical Outcome,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37,MATCHED,cortical,"Middle Temporal Gyrus, temporooccipital part",left,13,manual:exact
+75,Clinical Outcome,kang2024,Right Hemisphere Network,pain,Increase,0,1,1,46,UNMATCHED,,,,,
+94,Clinical Outcome,barroso2023,Left Thalamus,pain,Increase,1,0,1,81,MATCHED,subcortical,Left Thalamus,left,4,manual:exact
+95,Clinical Outcome,barroso2023,Right Thalamus,pain,Increase,1,0,1,81,MATCHED,subcortical,Right Thalamus,right,15,manual:exact
+96,Clinical Outcome,barroso2023,Left Amygdala,pain,Increase,1,0,1,81,MATCHED,subcortical,Left Amygdala,left,10,manual:exact
+97,Clinical Outcome,barroso2023,Right Amygdala,pain,Increase,1,0,1,81,MATCHED,subcortical,Right Amygdala,right,20,manual:exact
+98,Clinical Outcome,barroso2023,Left Hippocampus,pain,Increase,1,0,1,81,MATCHED,subcortical,Left Hippocampus,left,9,manual:exact
+99,Clinical Outcome,barroso2023,Right Anterior Hippocampus,pain,Increase,1,0,1,81,MATCHED,subcortical,Right Hippocampus,right,19,manual:exact
+100,Clinical Outcome,gwilym2010,Cerebellar Vermis VI,pain,Increase,1,0,1,16,UNMATCHED,,,,,
+101,Clinical Outcome,lewis2018,Ipsilateral Primary Somatosensory Cortex (S1),pain,Increase,1,0,1,29,MATCHED,cortical,Postcentral Gyrus,right,17,manual:exact
+102,Clinical Outcome,lewis2020,Right Amygdala,pain,Increase,1,0,1,46,MATCHED,subcortical,Right Amygdala,right,20,manual:exact
+103,Clinical Outcome,lewis2020,Right Nucleus Accumbens,pain,Increase,1,0,1,46,MATCHED,subcortical,Right Accumbens,right,21,manual:exact
+104,Clinical Outcome,lewis2020,Periaqueductal Gray,pain,Increase,1,0,1,46,UNMATCHED,,,,,
+105,Clinical Outcome,lewis2020,Left Caudate Nucleus,pain,Decrease,1,0,1,46,MATCHED,subcortical,Left Caudate,left,5,manual:exact
+106,Clinical Outcome,lewis2020,Right Insula,pain,Increase,1,0,1,46,MATCHED,cortical,Insular Cortex,right,2,manual:exact
+107,Clinical Outcome,lewis2020,Right Thalamus,pain,Increase,1,0,1,46,MATCHED,subcortical,Right Thalamus,right,15,manual:exact
+108,Clinical Outcome,lewis2020,Right Putamen,pain,Increase,1,0,1,46,MATCHED,subcortical,Right Putamen,right,17,manual:exact
+109,Clinical Outcome,lewis2020,Nucleus Cuneiformis,pain,Decrease,1,0,1,46,UNMATCHED,,,,,
+110,Clinical Outcome,ushio2024,Left Anterior Insula,pain,Decrease,0,1,1,15,MATCHED,cortical,Insular Cortex,left,2,manual:exact
+111,Clinical Outcome,ushio2024,Right Orbitofrontal Cortex,pain,Decrease,0,1,1,15,MATCHED,cortical,Frontal Orbital Cortex,right,33,manual:exact

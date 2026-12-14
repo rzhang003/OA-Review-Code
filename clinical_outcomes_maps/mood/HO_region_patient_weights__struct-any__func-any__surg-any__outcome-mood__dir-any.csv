@@ -1,0 +1,24 @@
+atlas,target_label,laterality,patients,studies
+cortical,Middle Frontal Gyrus,left,173.0,3
+cortical,Postcentral Gyrus,left,163.0,2
+cortical,Postcentral Gyrus,right,163.0,2
+cortical,"Inferior Temporal Gyrus, anterior division",left,159.0,1
+cortical,"Inferior Temporal Gyrus, anterior division",right,159.0,1
+cortical,"Inferior Temporal Gyrus, posterior division",left,159.0,1
+cortical,"Inferior Temporal Gyrus, posterior division",right,159.0,1
+cortical,"Inferior Temporal Gyrus, temporooccipital part",left,159.0,1
+cortical,"Inferior Temporal Gyrus, temporooccipital part",right,159.0,1
+cortical,Lingual Gyrus,left,159.0,1
+cortical,Lingual Gyrus,right,159.0,1
+cortical,Insular Cortex,left,136.0,1
+cortical,Insular Cortex,right,136.0,1
+cortical,Middle Frontal Gyrus,right,136.0,1
+cortical,Precentral Gyrus,left,27.0,1
+cortical,Precentral Gyrus,right,27.0,1
+subcortical,Left Thalamus,left,27.0,1
+subcortical,Right Thalamus,right,27.0,1
+cortical,"Inferior Frontal Gyrus, pars opercularis",right,25.0,1
+cortical,"Inferior Frontal Gyrus, pars triangularis",right,25.0,1
+cortical,"Middle Temporal Gyrus, anterior division",right,25.0,1
+cortical,"Middle Temporal Gyrus, posterior division",right,25.0,1
+cortical,"Middle Temporal Gyrus, temporooccipital part",right,25.0,1

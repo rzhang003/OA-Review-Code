@@ -1,0 +1,6 @@
+row,Source Sheet,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,status,target_atlas,target_label,laterality,atlas_value,match_type
+13,Clinical Outcome,alshuft2016,Left Rostral Middle Frontal Gyrus,pain,Decrease,1,0,0,40,UNMATCHED,,,,,
+34,Clinical Outcome,cheng2022,Body of Corpus Callosum,function,Decrease,1,0,0,88,UNMATCHED,,,,,
+35,Clinical Outcome,cheng2022,Splenium of Corpus Callosum,function,Decrease,1,0,0,88,UNMATCHED,,,,,
+54,Clinical Outcome,cottam2016,Left Mid-Insula,pain,Increase,0,1,0,26,UNMATCHED,,,,,
+92,Clinical Outcome,wang2025,Fimbria,pain,Moderator,1,0,0,36,UNMATCHED,,,,,

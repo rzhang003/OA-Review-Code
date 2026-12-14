@@ -1,0 +1,32 @@
+Unnamed: 0,Study ID,Region,Clinical Outcome,Increase/Decrease,Structural,Functional,Surgical,patients,Source Sheet
+,barroso2021,Left Inferior Temporal Gyrus,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Right Paracingulate Cortex,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Left Lateral Occipital Cortex,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Right Insula,pain,Increase,0,1,1,95,Clinical Outcome
+,barroso2021,Left Parietal Operculum,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Right Middle Temporal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Left Putamen,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Right Middle Frontal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Left Parahippocampal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Right Superior Temporal Gyrus,pain,Decrease,0,1,1,95,Clinical Outcome
+,barroso2021,Postcentral Gyrus,function,Decrease,0,1,1,95,Clinical Outcome
+,kang2022,Left Middle Temporal Gyrus,function,Decrease,1,0,1,37,Clinical Outcome
+,kang2024,Right Hemisphere Network,pain,Increase,0,1,1,46,Clinical Outcome
+,barroso2023,Left Thalamus,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Right Thalamus,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Left Amygdala,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Right Amygdala,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Left Hippocampus,pain,Increase,1,0,1,81,Clinical Outcome
+,barroso2023,Right Anterior Hippocampus,pain,Increase,1,0,1,81,Clinical Outcome
+,gwilym2010,Cerebellar Vermis VI,pain,Increase,1,0,1,16,Clinical Outcome
+,lewis2018,Ipsilateral Primary Somatosensory Cortex (S1),pain,Increase,1,0,1,29,Clinical Outcome
+,lewis2020,Right Amygdala,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Right Nucleus Accumbens,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Periaqueductal Gray,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Left Caudate Nucleus,pain,Decrease,1,0,1,46,Clinical Outcome
+,lewis2020,Right Insula,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Right Thalamus,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Right Putamen,pain,Increase,1,0,1,46,Clinical Outcome
+,lewis2020,Nucleus Cuneiformis,pain,Decrease,1,0,1,46,Clinical Outcome
+,ushio2024,Left Anterior Insula,pain,Decrease,0,1,1,15,Clinical Outcome
+,ushio2024,Right Orbitofrontal Cortex,pain,Decrease,0,1,1,15,Clinical Outcome
